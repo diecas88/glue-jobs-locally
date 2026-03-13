@@ -1,0 +1,19 @@
+# Docker & System
+.aws/
+.devcontainer/
+*.log
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+scripts/bash.sh
+
+# Spark/Hadoop
+derby.log
+metastore_db/
+spark-warehouse/
